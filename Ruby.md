@@ -2,7 +2,7 @@ This page contains resource links and best practices for Ruby development. As al
 ***
 ## Ruby Development Environment Setup 
 ### 1.1 Completely uninstall Ruby (_Optional_)
-(Note: Before uninstalling Ruby ensure that you have a working version of [HomeBrew](https://brew.sh/) / [LinuxBrew](http://linuxbrew.sh/).
+(Note: Before uninstalling Ruby ensure that you have a working version of [HomeBrew](https://brew.sh/) / [LinuxBrew](http://linuxbrew.sh/)  :beer: ).
 It is recommended to start with a clean install of Ruby.
 On Ubuntu you can run the following command sequence `apt-get purge ruby; apt-get autoremove`. (Note: be aware that `apt-get purge` will not remove any configuration files located in your home directory - be sure to remove these manually if applicable)
 
