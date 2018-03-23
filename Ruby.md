@@ -1,1 +1,1 @@
-hello world!
+This page contains resource links and best practices for Ruby development. As always, if you have a question feel free to shoot me an email at xan@noisetouchesgenerations.com with the subject **Ruby**
