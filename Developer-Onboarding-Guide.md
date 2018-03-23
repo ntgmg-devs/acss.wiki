@@ -1,0 +1,12 @@
+
+# Developer Onboarding Guide
+This page details information regarding environment setup, team conventions and best practices, and resource links.  If you have any additional questions feel free to shoot me an email at _xan@noisetouchesgenerations.com_
+
+***
+## 1. Permissions
+- Ensure that you are a member of the [ntgmg-devs](https://github.com/ntgmg-devs) organization on GitHub.  Request access or shoot me an email with the subject **Developer Onboarding**.
+
+## 2. Development Environment Setup
+-  This project is written in Ruby :gem: (wondering about emojis - check out the supported list [here](https://gist.github.com/rxaviers/7360908)).  Find the team best practices for Ruby here.
+
+
