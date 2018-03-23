@@ -7,6 +7,6 @@ This page details information regarding environment setup, team conventions and 
 - Ensure that you are a member of the [ntgmg-devs](https://github.com/ntgmg-devs) organization on GitHub.  Request access or shoot me an email with the subject **Developer Onboarding**.
 
 ## 2. Development Environment Setup
--  This project is written in Ruby :gem: (wondering about emojis - check out the supported list [here](https://gist.github.com/rxaviers/7360908)).  Find the team best practices for Ruby here.
+-  This project is written in Ruby :gem: (wondering about emojis - check out the supported list [here](https://gist.github.com/rxaviers/7360908)).  Read and follow the setup instructions in guidelines detailed [here](https://github.com/ntgmg-devs/acss/wiki/Ruby).
 
 
