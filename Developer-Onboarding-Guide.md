@@ -9,4 +9,10 @@ This page details information regarding environment setup, team conventions and 
 ## 2. Development Environment Setup (_2 hours_)
 -  This project is written in Ruby :gem: (wondering about emojis - check out the supported list [here](https://gist.github.com/rxaviers/7360908)).  Read and follow the setup instructions in guidelines detailed [here](https://github.com/ntgmg-devs/acss/wiki/Ruby).
 
-## 3. Project Onboarding
+## 3. Team Onboarding
+- Familiarize yourself with our team principles
+- Familiarize yourself with our team processes
+
+## 4. Project Onboarding 
+- Read the working backwards page for this project.  
+
