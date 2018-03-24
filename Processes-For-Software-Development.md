@@ -9,5 +9,5 @@
 
 ## Code Reviews
 ### All changes must be reviewed before they are released to any colloborative branch - read this again
-- the cr process that we follow is detailed [here](https://willowtreeapps.com/ideas/best-practices-for-effective-code-reviews) 
+- the CR process that we follow is detailed [here](https://willowtreeapps.com/ideas/best-practices-for-effective-code-reviews) 
 
