@@ -12,4 +12,5 @@ On Ubuntu you can run the following command sequence `apt-get purge ruby; apt-ge
 
 ### 1.3 Install Bundler
 - We use Bundler to manage our dependencies. download Bundler using the following command `gem install bundler`
+
  
