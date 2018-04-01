@@ -1,15 +1,28 @@
-The interaction between a user and a dialog flow agent consist of the following key components
-1. The Invocation
+The interaction between a **user** and a dialog flow **agent** consist of the following key components:
+_**1. The Invocation**_
 The invocation of the agent triggered by a user request
-2. Intent
+_**2. Intent**_
 A mapping between what a user says and the correct action to take. 
-1. Training Phrase
+_**1. Training Phrase**_
 Added to the intent to assist the agent in recognizing the question posed by the user 
-3. Entity
+_**3. Entity**_
 A domain-related keyword which assists the agent in fulfilling the request
-4. The Fulfillment Request
+_**4. The Fulfillment Request**_
 A request sent by an agent to an upstream web service to obtain domain information used the response.
-5. The Response
+_**5. The Response**_
 the response sent to the user 
-6. Context
-The state used to route requests between intents, and repair broken conversations.
+_**6. Context**_
+The state used to **route requests between intents** and **repair broken conversations**.
+
+## Intents
+Intent interfaces have the following sections:
+### Training Phrases: 
+* Modeled as "user says" expressions
+* Each expression can be expressed using one of two modes
+  * Example mode (")
+  * Template mode (@)
+  (Note: google recommends using examples rather than templates since 1. the machine learning model will learn 
+   faster and B. it is easier)
+ 
+
+
